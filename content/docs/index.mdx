@@ -1,32 +1,63 @@
 ---
-title: Hello World
+title: aghub
 description: |
-  Your first `document`
-  You'll love it!
+  One hub for every AI coding agent. 
+  Unified configuration management for 22+ assistants.
 ---
 
-Hey there! Fumadocs is the docs framework that also works on React Router!
+import { Cards, Card } from 'fumadocs-ui/components/card';
 
-## Heading
+# aghub
 
-Hello World
+**One hub for every AI coding agent.**
+
+aghub provides unified configuration management for 22+ AI coding assistants. Configure once, deploy everywhere.
+
+## Features
 
 <Cards>
-  <Card title="Learn more about React Router" href="https://reactrouter.com" />
-  <Card title="Learn more about Fumadocs" href="https://fumadocs.dev" />
+  <Card title="Unified MCP Management" href="/docs/mcp">
+    Configure MCP servers once and deploy to any supported agent
+  </Card>
+  <Card title="Portable Skills" href="/docs/skills">
+    Import .skill packages or author skills with SKILL.md frontmatter
+  </Card>
+  <Card title="Flexible Scoping" href="/docs/scoping">
+    Global, project, or merged config views per agent
+  </Card>
+  <Card title="Installation" href="/docs/installation">
+    Get started with aghub on your platform
+  </Card>
 </Cards>
 
-```ts
-console.log('I love React!');
+## Supported Agents
+
+aghub supports 22+ AI coding assistants including:
+
+- **Claude Code** - Anthropic's official CLI
+- **Cursor** - AI-powered code editor
+- **Windsurf** - Codeium's AI IDE
+- **OpenCode** - Open source coding agent
+- **Gemini CLI** - Google's Gemini terminal tool
+- And many more...
+
+## Quick Start
+
+Download the latest release from [GitHub Releases](https://github.com/akarachen/aghub/releases) and you're ready to go!
+
+```bash
+# View all configured agents
+aghub list
+
+# Manage MCP servers
+aghub mcp list
+aghub mcp add <server-name>
+
+# Manage skills
+aghub skill list
+aghub skill install <skill-name>
 ```
 
-### Heading
+## License
 
-#### Heading
-
-| Head                            | Description                         |
-| ------------------------------- | ----------------------------------- |
-| `hello`                         | Hello World                         |
-| very **important**              | Hey                                 |
-| _Surprisingly_                  | Fumadocs                            |
-| very long text that looks weird | hello world hello world hello world |
+MIT License - see [LICENSE](https://github.com/akarachen/aghub/blob/main/LICENSE) for details.
